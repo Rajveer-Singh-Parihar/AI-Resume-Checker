@@ -1,0 +1,44 @@
+John Smith
+Software Engineer
+
+Contact Information:
+Email: john.smith@email.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johnsmith
+
+Professional Summary:
+Experienced software engineer with 5 years of experience in full-stack development. Skilled in Python, JavaScript, and cloud technologies. Passionate about creating scalable applications and solving complex problems.
+
+Work Experience:
+
+Senior Software Engineer | Tech Corp | 2021 - Present
+• Developed and maintained web applications using Python and Flask
+• Implemented RESTful APIs serving 10,000+ daily active users
+• Collaborated with cross-functional teams to deliver features on time
+• Optimized database queries resulting in 40% performance improvement
+
+Software Engineer | StartupXYZ | 2019 - 2021
+• Built responsive web applications using React and Node.js
+• Worked on microservices architecture using Docker and Kubernetes
+• Participated in code reviews and mentored junior developers
+• Implemented automated testing reducing bugs by 30%
+
+Technical Skills:
+• Programming Languages: Python, JavaScript, Java, SQL
+• Frameworks: Flask, Django, React, Node.js
+• Databases: PostgreSQL, MongoDB, Redis
+• Cloud Platforms: AWS, Google Cloud Platform
+• Tools: Git, Docker, Kubernetes, Jenkins
+
+Education:
+Bachelor of Science in Computer Science
+University of Technology | 2015 - 2019
+GPA: 3.8/4.0
+
+Certifications:
+• AWS Certified Developer Associate
+• Google Cloud Professional Developer
+
+Projects:
+E-commerce Platform - Built a full-stack e-commerce application with payment integration
+Data Analytics Dashboard - Created real-time analytics dashboard using Python and D3.js
